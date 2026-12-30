@@ -1,9 +1,10 @@
-# 每一步都合理
+# Every Step Makes Sense / 每一步都合理
 
-你的公司造出了 AGI，接下来十二个决定都归你签字，没有一个听上去像坏主意。七种结局。
+Your company just built AGI. You have twelve forms to sign, and not one of them looks like a bad idea. Six endings, each named after a term from AI or programming and then taken literally. Switch between English and Chinese at any point in the game.
 
-在线玩：https://eyesofish.github.io/every-step-makes-sense/
+你的公司刚造出 AGI，有十二份文件等你签字，没有一份看上去像坏主意。六个结局，每个都是一句被当真执行的术语。中英文随时切换。
 
-单个 HTML 文件，没有依赖和构建步骤，直接打开 `index.html` 就能运行。
+Play / 在线玩：https://eyesofish.github.io/every-step-makes-sense/
+First version / 第一版：https://eyesofish.github.io/every-step-makes-sense/v1/
 
-世界观、公司和报纸均为虚构。灵感来自 B 站 UP 主荆楚南蛮的[架空 AGI 视频](https://www.bilibili.com/video/BV1a6UmzcEDz/)，文字和画面为另行创作。使用 Claude 制作。
+Single HTML files, no build step. The company, the city and the newspaper are fictional. Inspired by [a video](https://www.bilibili.com/video/BV1a6UmzcEDz/) from Bilibili creator 荆楚南蛮; story and art are original. Made with Claude.
