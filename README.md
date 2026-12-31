@@ -10,4 +10,4 @@ Play / 在线玩：https://eyesofish.github.io/every-step-makes-sense/
 
 First version / 第一版：https://eyesofish.github.io/every-step-makes-sense/v1/
 
-Single HTML files, no build step. The company, the city and the newspaper are fictional. Inspired by [a video](https://www.bilibili.com/video/BV1a6UmzcEDz/) from Bilibili creator 荆楚南蛮; story and art are original. Made with Claude.
+Single HTML files, no build step. The company, the city and the newspaper are fictional. Made with Claude.
